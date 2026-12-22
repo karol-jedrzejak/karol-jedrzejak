@@ -32,6 +32,14 @@ Frontend:
 
 # Projects 🚀
 
+## Robot Monitor App [Since 2026]
+
+<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/RMA.png" height="200">
+
+![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)](https://nestjs.com/) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+Application for monitoring of industrial robots: 3D visualization of robot operations, archiving of welding parameters, and production data.
+
 ## [NAUD fundation website](https://naud-website-web.vercel.app) [2026]
 
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Sanity](https://img.shields.io/badge/Sanity%20V3-supported-4e5452?style=flat) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
@@ -51,6 +59,9 @@ AI CV Generator is a web application for organizing a professional profile and c
 A business trip management system designed to automate the complete business trip workflow — from submitting and approving trips to calculating allowances and settling expenses. The application follows a decoupled architecture with a Laravel REST API backend and a React + TypeScript frontend. The project is currently in development.
 
 ## PlatformaTS Management Platform [Since 2023]
+
+<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/PlatformaTS.jpg
+" height="200">
 
 ![Laravel](https://img.shields.io/badge/Laravel-EF3B2D?style=flat&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
