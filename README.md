@@ -39,10 +39,9 @@ Frontend:
 
 ## Robot Monitor App [Since 2026]
 
+![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![ClaudeCode](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white) ![GithubCopilot](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white)
+
 <img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/RMA.png" height="300">
-
-![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)(https://nestjs.com/) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![ClaudeCode](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white) ![GithubCopilot](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white)
-
 Application for monitoring of industrial robots: 3D visualization of robot operations, archiving of welding parameters, and production data.
 
 ## [NAUD fundation website](https://naud-website-web.vercel.app) [2026]
@@ -65,9 +64,9 @@ A business trip management system designed to automate the complete business tri
 
 ## PlatformaTS Management Platform [Since 2023]
 
-<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/PlatformaTS.jpg" height="300">
-
 ![Laravel](https://img.shields.io/badge/Laravel-EF3B2D?style=flat&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+
+<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/PlatformaTS.jpg" height="300">
 
 A custom CRM business management platform developed for Technika Spawalnicza. The system supports multiple business processes and integrates external APIs to automate everyday operations.
 
