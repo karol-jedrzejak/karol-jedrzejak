@@ -65,8 +65,7 @@ A business trip management system designed to automate the complete business tri
 
 ## PlatformaTS Management Platform [Since 2023]
 
-<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/PlatformaTS.jpg
-" height="300">
+<img src="https://raw.githubusercontent.com/karol-jedrzejak/karol-jedrzejak/refs/heads/main/PlatformaTS.jpg" height="300">
 
 ![Laravel](https://img.shields.io/badge/Laravel-EF3B2D?style=flat&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
