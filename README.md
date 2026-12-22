@@ -12,7 +12,7 @@ I also have a background in **Automation and Robotics**, including experience in
 
 AI/LLM:
 ![ClaudeCode](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white)
-![GithubCopilot](https://img.shields.io/badge/Claude_Code-555?style=flat&logo=claude&logoColor=white)
+![GithubCopilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=github&logoColor=white)
 ![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat&logo=ollama&logoColor=white)
 
 Backend:
